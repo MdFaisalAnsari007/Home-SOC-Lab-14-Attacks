@@ -1,0 +1,6 @@
+﻿SOC LAB EXECUTION EVIDENCE
+Marker: SOC-LAB-T1059-20261120-A
+Computer: TARGET-PC
+User: TARGET-PC\Viper
+Execution Time: 11/20/2026 00:19:12
+Script: C:\SOC-Lab\Attack03\Suspicious-PowerShell.ps1

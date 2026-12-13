@@ -1,0 +1,6 @@
+SOC LAB - DUMMY DATA
+Hostname: TEST-PC-001
+Operating System: Windows 10
+Asset Type: Workstation
+Classification: Synthetic training data
+Marker: SOC-LAB-T1560.001-FRESH01

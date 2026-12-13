@@ -1,0 +1,78 @@
+"TimeCreated","Id","ProviderName","MachineName","Message"
+"28-11-2026 00:52:12","4948","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was deleted.
+	
+Profile Changed:	All
+
+Deleted Rule:
+	Rule ID:	{a5ff47f5-c5f2-4c47-9f9d-4807f01149d1}
+	Rule Name:	SOC-LAB-T1562.004"
+"28-11-2026 00:51:47","4947","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was modified.
+	
+Profile Changed:	All
+
+Modified Rule:
+	Rule ID:	{a5ff47f5-c5f2-4c47-9f9d-4807f01149d1}
+	Rule Name:	SOC-LAB-T1562.004"
+"28-11-2026 00:51:28","4947","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was modified.
+	
+Profile Changed:	All
+
+Modified Rule:
+	Rule ID:	{a5ff47f5-c5f2-4c47-9f9d-4807f01149d1}
+	Rule Name:	SOC-LAB-T1562.004"
+"28-11-2026 00:50:51","4946","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was added.
+	
+Profile Changed:	All
+
+Added Rule:
+	Rule ID:	{a5ff47f5-c5f2-4c47-9f9d-4807f01149d1}
+	Rule Name:	SOC-LAB-T1562.004"
+"28-11-2026 00:12:39","4948","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was deleted.
+	
+Profile Changed:	All
+
+Deleted Rule:
+	Rule ID:	{90e2fb49-9845-4cea-836c-2f215e7b8499}
+	Rule Name:	SOC-LAB-T1562.004"
+"27-11-2026 23:59:49","4947","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was modified.
+	
+Profile Changed:	All
+
+Modified Rule:
+	Rule ID:	{90e2fb49-9845-4cea-836c-2f215e7b8499}
+	Rule Name:	SOC-LAB-T1562.004"
+"27-11-2026 23:59:41","4946","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was added.
+	
+Profile Changed:	All
+
+Added Rule:
+	Rule ID:	{90e2fb49-9845-4cea-836c-2f215e7b8499}
+	Rule Name:	SOC-LAB-T1562.004"
+"27-11-2026 23:51:54","4948","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was deleted.
+	
+Profile Changed:	All
+
+Deleted Rule:
+	Rule ID:	{25e1df27-0f2b-4c8b-8605-32901ac71fdb}
+	Rule Name:	SOC-LAB-T1562.004"
+"27-11-2026 23:51:46","4947","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was modified.
+	
+Profile Changed:	All
+
+Modified Rule:
+	Rule ID:	{25e1df27-0f2b-4c8b-8605-32901ac71fdb}
+	Rule Name:	SOC-LAB-T1562.004"
+"27-11-2026 23:51:07","4947","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was modified.
+	
+Profile Changed:	All
+
+Modified Rule:
+	Rule ID:	{25e1df27-0f2b-4c8b-8605-32901ac71fdb}
+	Rule Name:	SOC-LAB-T1562.004"
+"27-11-2026 23:50:05","4946","Microsoft-Windows-Security-Auditing","Target-PC","A change was made to the Windows Firewall exception list. A rule was added.
+	
+Profile Changed:	All
+
+Added Rule:
+	Rule ID:	{25e1df27-0f2b-4c8b-8605-32901ac71fdb}
+	Rule Name:	SOC-LAB-T1562.004"

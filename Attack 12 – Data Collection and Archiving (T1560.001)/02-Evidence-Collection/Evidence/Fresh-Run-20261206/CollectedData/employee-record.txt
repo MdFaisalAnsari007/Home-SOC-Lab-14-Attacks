@@ -1,0 +1,6 @@
+SOC LAB - DUMMY DATA
+File: Employee Records
+Employee: Test User 001
+Department: IT
+Classification: Synthetic training data
+Marker: SOC-LAB-T1560.001-FRESH01

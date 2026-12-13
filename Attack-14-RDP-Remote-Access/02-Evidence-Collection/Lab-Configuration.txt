@@ -1,0 +1,11 @@
+﻿Attack 14 - Remote Access Investigation
+MITRE ATT&CK: T1021.001
+
+Target Host: TARGET-PC
+Target IP: 192.168.20.10
+Source IP: 192.168.20.11
+RDP Port: TCP 3389
+Lab Account: soc_rdp_lab
+Splunk Index: endpoint
+Sysmon Service: Running
+Collection Time: 2026-12-10T23:53:36.4583982+05:30

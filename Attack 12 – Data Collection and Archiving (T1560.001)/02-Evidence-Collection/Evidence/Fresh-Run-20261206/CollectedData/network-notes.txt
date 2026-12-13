@@ -1,0 +1,6 @@
+SOC LAB - DUMMY DATA
+Network: 192.168.20.0/24
+Gateway: 192.168.20.1
+DNS: 192.168.20.1
+Classification: Synthetic training data
+Marker: SOC-LAB-T1560.001-FRESH01

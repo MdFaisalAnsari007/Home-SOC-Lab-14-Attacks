@@ -1,0 +1,52 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261210171313
+Username: TARGET-PC\Viper
+RunAs User: TARGET-PC\Viper
+Configuration Name: 
+Machine: TARGET-PC (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\Viper\Documents\SOC-Analyst-Portfolio\Attack-13-Security-Log-Clearing\01-Attack-Simulation\attack13-logclear.ps1
+Process ID: 7568
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Viper\Documents\Attack13-Evidence\attack13-execution-evidence.txt
+==========================================
+ ATTACK 13 - SECURITY LOG CLEARING ATTEMPT
+==========================================
+
+[1] Lab identification
+Marker: SOC-LAB-T1070.001-LOGCLEAR
+Hostname: TARGET-PC
+User: TARGET-PC\Viper
+Time: 2026-12-10T17:13:14.0509751+05:30
+
+[2] Checking execution privileges
+Administrative token: False
+
+[3] Attempting Security log clearing
+Command: wevtutil.exe cl Security
+
+[4] Command output
+Failed to clear log Security.
+Access is denied.
+
+[5] Execution result
+Exit Code: 5
+Result: Security log clearing attempt was denied or failed.
+
+Lab Marker: SOC-LAB-T1070.001-LOGCLEAR
+
+==========================================
+ ATTACK 13 SIMULATION FINISHED
+==========================================
+**********************
+Windows PowerShell transcript end
+End time: 20261210171314
+**********************

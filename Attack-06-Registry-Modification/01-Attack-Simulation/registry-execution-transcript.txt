@@ -1,0 +1,68 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261210223722
+Username: TARGET-PC\Viper
+RunAs User: TARGET-PC\Viper
+Configuration Name: 
+Machine: TARGET-PC (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\Viper\Documents\SOC-Analyst-Portfolio\Attack-06-Registry-Modification\01-Attack-Simulation\registry-modification.ps1
+Process ID: 4996
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Viper\Documents\SOC-Analyst-Portfolio\Attack-06-Registry-Modification\01-Attack-Simulation\registry-execution-transcript.txt
+============================================
+ ATTACK 06 - REGISTRY MODIFICATION
+ MITRE ATT&CK T1112
+============================================
+Marker: SOC-LAB-T1112-FRESH-20261210
+Hostname: TARGET-PC
+User: TARGET-PC\Viper
+Time: 2026-12-10T22:37:22.9305340+05:30
+
+[1] Creating controlled test registry key
+Registry path: HKCU:\Software\SOC-Lab\Attack06
+
+[2] Creating initial registry values
+Initial registry values created.
+
+[3] Modifying registry values
+Registry values modified.
+
+[4] Reading final registry contents
+
+
+LabMarker           : SOC-LAB-T1112-FRESH-20261210
+InvestigationStatus : SOC-INVESTIGATION-TEST
+TestSetting         : 1
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\SOC-Lab\Attack06
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\SOC-Lab
+PSChildName         : Attack06
+PSDrive             : HKCU
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+
+
+
+[5] Exporting registry evidence
+The operation completed successfully.
+
+[6] Recording final execution details
+Marker: SOC-LAB-T1112-FRESH-20261210
+Registry path: HKCU:\Software\SOC-Lab\Attack06
+User: TARGET-PC\Viper
+Hostname: TARGET-PC
+Completion time: 2026-12-10T22:37:23.1212649+05:30
+
+Registry modification simulation completed.
+============================================
+**********************
+Windows PowerShell transcript end
+End time: 20261210223723
+**********************

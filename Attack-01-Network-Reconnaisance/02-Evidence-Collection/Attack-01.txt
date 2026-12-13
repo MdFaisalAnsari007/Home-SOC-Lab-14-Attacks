@@ -1,0 +1,69 @@
+# Nmap Scanning Session Log
+# Target IP: 192.168.20.10
+# Date: Thursday, 12 November 2026
+
+---
+
+### Command 1: Ping / Host Discovery Scan
+$ nmap -sn 192.168.20.10
+
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-11-12 18:18 +0530
+mass_dns: warning: Unable to determine any DNS servers. Reverse DNS is disabled. Try using --system-dns or specify valid servers with --dns-servers
+Nmap scan report for 192.168.20.10
+Host is up (0.0018s latency).
+MAC Address: 08:00:27:A2:87:EC (Oracle VirtualBox virtual NIC)
+Nmap done: 1 IP address (1 host up) scanned in 0.06 seconds
+
+---
+
+### Command 2: TCP SYN Port Scan on Selected Ports
+
+$ nmap -sT -Pn -n -p 135,139,445,3389,5985 192.168.20.10
+
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-11-12 18:18 +0530
+Nmap scan report for 192.168.20.10
+Host is up (0.0013s latency).
+
+PORT     STATE    SERVICE
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+445/tcp  filtered microsoft-ds
+3389/tcp open     ms-wbt-server
+5985/tcp filtered wsman
+
+Nmap done: 1 IP address (1 host up) scanned in 1.32 seconds
+
+---
+
+### Command 3: Service Version Detection on Port 3389
+$ nmap -sV -Pn -n -p 3389 192.168.20.10
+
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-11-12 18:18 +0530
+Nmap scan report for 192.168.20.10
+Host is up (0.00094s latency).
+
+PORT     STATE SERVICE VERSION
+3389/tcp open  ms-wbt-server Microsoft Terminal Services
+MAC Address: 08:00:27:A2:87:EC (Oracle VirtualBox virtual NIC)
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 6.76 seconds
+
+---
+
+### Command 4: Nmap Scan with Output File (`-oN attack01.txt`)
+$ nmap -sT -Pn -n -p 135,139,445,3389,5985 -oN attack01.txt 192.168.20.10
+
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-11-12 18:19 +0530
+Nmap scan report for 192.168.20.10
+Host is up (0.0013s latency).
+
+PORT     STATE    SERVICE
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+445/tcp  filtered microsoft-ds
+3389/tcp open     ms-wbt-server
+5985/tcp filtered wsman
+
+Nmap done: 1 IP address (1 host up) scanned in 1.48 seconds

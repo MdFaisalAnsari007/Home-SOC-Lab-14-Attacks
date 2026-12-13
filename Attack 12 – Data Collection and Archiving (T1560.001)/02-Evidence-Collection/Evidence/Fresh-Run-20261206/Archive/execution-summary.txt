@@ -1,0 +1,12 @@
+SOC LAB - ATTACK 12
+Technique: T1560.001
+Technique Name: Archive Collected Data
+Execution Time: 12/08/2026 17:11:53
+User: TARGET-PC\Viper
+Hostname: TARGET-PC
+Marker: SOC-LAB-T1560.001-FRESH01
+Source Directory: C:\SOC-Lab\Attack12\Fresh-Run-20261206\CollectedData
+Archive Path: C:\SOC-Lab\Attack12\Fresh-Run-20261206\Archive\CollectedData-FRESH01.zip
+Archive Size: 789
+SHA256: 334C0969251CBF62294A27D6738316DDF8E4BAC2461C55F5CC28E6AB11AAF889
+Status: Completed
